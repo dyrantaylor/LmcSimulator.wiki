@@ -39,3 +39,15 @@ Indirect -
 ~~~
 STAV INDEX*
 ~~~
+
+### In Machine code
+
+The left most digit of the operand of instructions which take data will be either 0 (immediate), 1 (direct), or 2 (indirect). 
+
+For example:
+
+`SUB #786` - `0200786` - `02` (opcode for sub) `0` (immediate addressing) `0786` (value to be subtracted)
+
+`SUB 786`  - `0210786` - `02` (opcode for sub) `1` (immediate addressing) `0786` (address of value to be subtracted)
+
+`SUB 786*` - `0220786` - `02` (opcode for sub) `2` (immediate addressing) `0786` (address of address of value to be subtracted)
