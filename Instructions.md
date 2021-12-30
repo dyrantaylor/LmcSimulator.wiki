@@ -18,3 +18,5 @@
 | STAV                      | 13xxxxx      | Stores value in ACC to address specified in VRAM                                   |&cross;|&check;|&check;|
 | LDAV                      | 15xxxxx      | Loads value from specified address in VRAM to ACC                                  |&cross;|&check;|&check;|
 | PUSH                      | 14xxxxx      | Push VRAM to display                                                               |N/a|N/a|N/a|
+|CALL                       | 21xxxxx      | Move to the specified address and resume exectution from the next Address when `RTN` is used |&cross;|&check;|&check;|
+|RTN                        | 2200000      | Return to the instruction after CALL was used, crash otherwise                              |N/a|N/a|N/a|
