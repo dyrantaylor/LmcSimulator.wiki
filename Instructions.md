@@ -1,6 +1,6 @@
 |                           |              | <td colspan=3>  Supported  Addressing Modes                                              ||||
 | -                         |             -|   -                                                                                |-|-|-|
-| Assembly instruction      | machine code |Description                                                                         |IMM| DIR| IND|
+| Assembly instruction      | machine code |Description                                                                         |IM| DI| IN|
 | ADD                       | 01xxxxx      | Add the contents of the memory address to the Accumulator                          |&check;|&check;|&check;|
 | SUB                       | 02xxxxx      | Subtract the contents of the memory address from the Accumulator                   |&check;|&check;|&check;|
 | STA                       | 03xxxxx      | Store the value in the Accumulator in the memory address given.                    |&cross;|&check;|&check;|
