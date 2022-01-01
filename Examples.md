@@ -55,6 +55,6 @@ reset LDA #0
       STA INDEX
       RTN
 
-GRN DAT 90
+GRN DAT 900
 INDEX DAT 0
 ```
